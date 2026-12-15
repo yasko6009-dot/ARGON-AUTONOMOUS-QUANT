@@ -1,0 +1,19 @@
+[Unit]
+Description=ARGON autonomous quant paper-only research engine
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/home/yasko6009/ARGON_AUTONOMOUS_QUANT
+Environment=PYTHONUNBUFFERED=1
+Environment=MAX_SYMBOLS=0
+ExecStart=/home/yasko6009/ARGON_AUTONOMOUS_QUANT/.venv/bin/python -u -m argon_live
+Restart=always
+RestartSec=15s
+TimeoutStopSec=45s
+KillMode=control-group
+StandardOutput=append:/home/yasko6009/ARGON_AUTONOMOUS_QUANT/state/engine.log
+StandardError=append:/home/yasko6009/ARGON_AUTONOMOUS_QUANT/state/engine.log
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,14 @@
+**/.env*
+**/.venv*/
+**/__pycache__/
+**/*.sqlite*
+**/*.db
+**/*.log
+**/*.jsonl
+**/*.pem
+**/*.key
+**/continuous_journals/
+**/REAL_ORDER_JOURNAL.json
+**/state/
+**/STOP_LIVE
+**/STOP_CONTINUOUS

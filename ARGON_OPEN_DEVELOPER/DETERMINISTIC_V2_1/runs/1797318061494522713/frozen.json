@@ -1,0 +1,72 @@
+{
+  "end": 1797339661.5772572,
+  "folder": "/home/yasko6009/ARGON_OPEN_DEVELOPER/DETERMINISTIC_V2_1/runs/1797318061494522713",
+  "formal": "cvc5:/home/yasko6009/ARGON_AUTONOMOUS_QUANT/.venv/bin/python:unsat",
+  "history": {
+    "base": 1048.253505411598,
+    "behavior": "4c782c6bf16a4d9f5f9d8f49c27f17ec1e0130ae03244b02c7866a4dce8a0395",
+    "best_removed": 365.79129276449055,
+    "blocks": 12,
+    "coverage": 64712,
+    "drawdown": 271.0515925316481,
+    "duplicate_of": null,
+    "fold_net": {
+      "19": -167.3103844419779,
+      "2": 192.93621251865008,
+      "21": -90.01303587051656,
+      "22": 522.7609293620427,
+      "24": 67.2896551354058,
+      "25": 497.85994257895317,
+      "26": 65.0776713837759,
+      "29": -25.539803033444134,
+      "41": -196.1370290273578,
+      "7": -98.19657177173838,
+      "8": 122.9756938135344,
+      "9": -3.151058520793992
+    },
+    "fold_trade_counts": {
+      "19": 1,
+      "2": 1,
+      "21": 1,
+      "22": 1,
+      "24": 1,
+      "25": 1,
+      "26": 2,
+      "29": 1,
+      "41": 3,
+      "7": 3,
+      "8": 3,
+      "9": 2
+    },
+    "folds": 42,
+    "genome": {
+      "learner": "huber",
+      "lookback": 7200,
+      "margin": 10,
+      "mode": "COMBINED",
+      "nonlinear": false,
+      "programs": [
+        "(lambda (madd (ret1 $0) (mneg (mavg (ret6 $0) (ret24 $0)))))",
+        "(lambda (mavg (mavg (mavg (ret6 $0) (ret24 $0)) (madd (imbalance $0) (microprice $0))) (madd (imbalance $0) (ret1 $0))))",
+        "(lambda (mavg (ret6 $0) (ret24 $0)))",
+        "(lambda (mneg (mavg (ret6 $0) (ret24 $0))))",
+        "(lambda (msub (madd (imbalance $0) (ret1 $0)) (madd (imbalance $0) (ret6 $0))))"
+      ],
+      "reg": 3.0
+    },
+    "id": "6f7714db0b5663723de9335a7f925eec0db40f8cce21ed8bf60a262cee7e3d9b",
+    "mean": 44.427611106326665,
+    "negative_folds": 6,
+    "pf": 2.371692233234923,
+    "positive_folds": 6,
+    "qualified_history": true,
+    "selection_fitness": 13.019733099840533,
+    "status": "OK",
+    "stress": 888.5522221265333,
+    "symbols": 18,
+    "trades": 20,
+    "win_rate": 0.45
+  },
+  "policy_sha256": "10072e220050b63b786e1c1418a8d3b3a9868158f3d437a51068df03fb41b652",
+  "start": 1797318061.5772572
+}

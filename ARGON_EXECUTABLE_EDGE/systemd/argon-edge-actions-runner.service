@@ -1,0 +1,16 @@
+[Unit]
+Description=ARGON EXECUTABLE EDGE GitHub Actions local runner
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/ARGON_EXECUTABLE_EDGE/.actions-runner
+ExecStart=%h/ARGON_EXECUTABLE_EDGE/.actions-runner/run.sh
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

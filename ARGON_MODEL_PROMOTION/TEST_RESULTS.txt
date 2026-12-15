@@ -1,0 +1,61 @@
+PASS DET parity RAW False
+PASS DET parity RAW True
+PASS DET parity DSL False
+PASS DET parity DSL True
+PASS DET parity COMBINED False
+PASS DET parity COMBINED True
+PASS injected candidate code refused even with matching hash
+PASS META parity RAW linear direct
+PASS META parity RAW linear decompose
+PASS META parity RAW linear hurdle
+PASS META parity RAW quadratic direct
+PASS META parity RAW quadratic decompose
+PASS META parity RAW quadratic hurdle
+PASS META parity RAW interaction direct
+PASS META parity RAW interaction decompose
+PASS META parity RAW interaction hurdle
+PASS META parity DSL linear direct
+PASS META parity DSL linear decompose
+PASS META parity DSL linear hurdle
+PASS META parity DSL quadratic direct
+PASS META parity DSL quadratic decompose
+PASS META parity DSL quadratic hurdle
+PASS META parity DSL interaction direct
+PASS META parity DSL interaction decompose
+PASS META parity DSL interaction hurdle
+PASS META parity COMBINED linear direct
+PASS META parity COMBINED linear decompose
+PASS META parity COMBINED linear hurdle
+PASS META parity COMBINED quadratic direct
+PASS META parity COMBINED quadratic decompose
+PASS META parity COMBINED quadratic hurdle
+PASS META parity COMBINED interaction direct
+PASS META parity COMBINED interaction decompose
+PASS META parity COMBINED interaction hurdle
+PASS prospective report canonical hash and qualification
+PASS single lucky outlier rejected
+PASS insufficient coverage rejected
+PASS incumbent tie rejected
+PASS first model independently qualifies against cash
+PASS added stress cost enforced
+PASS no simultaneous positions
+PASS SQLite read-only and payload validation
+{"event": "HISTORY_SELFTEST_OK", "sparse_samples": 25, "research_features_equal": true, "stale_entry_rejected": true, "known_loss_reset": true}
+PASS V5 history regression against archived research source
+PASS V5 mocked broker regression on adapted module
+{"event": "REAL_MODE_ARMED", "reference_entry_cap": "0.50", "leverage": 1, "side": "LONG_SHORT", "max_entry_attempts": 1, "hold_seconds": 300, "scan_seconds": 4, "frozen_end": 1797335457.2829618, "policy_sha256": "65ad67a7237249b85128629941f546ef6ac7380424bdfdc0ffcbbbb7aa387c1c", "threshold_bps": 10.0, "forward_qualified": true, "execution_version": 5, "history_policy": "RESEARCH_MATCH_SPARSE_PRESERVED", "entry_price_source": "FRESH_SCORED_WS_IOC", "recheck_seconds": 0.01, "recheck_window": 30.0}
+{"event": "LONG_SIGNAL", "symbol": "TEST-USDT-SWAP", "long_bps": 20.0, "short_bps": -20.0, "fits_budget": true, "book_age_seconds": 0.001}
+{"event": "PREPARATION_STARTED", "symbol": "TEST-USDT-SWAP"}
+{"event": "RECHECK_WINDOW_STARTED", "symbol": "TEST-USDT-SWAP", "reason": "PREPARED", "window_seconds": 30.0}
+{"event": "LEVERAGE_VERIFIED_RECHECK_SIGNAL", "symbol": "TEST-USDT-SWAP", "prepare_ms": 0.4}
+{"event": "LONG_SIGNAL", "symbol": "TEST-USDT-SWAP", "long_bps": 20.0, "short_bps": -20.0, "fits_budget": true, "book_age_seconds": 0.001}
+PASS adapted V5 async signal-to-entry path, fake exchange only
+PASS modified live source blocked
+{"event": "CONTINUOUS_SELFTEST_OK", "scope": "two_serial_cycles_terminal_archive_partial_exit_no_fill_abort_unresolved_and_account_guard"}
+PASS original continuous journal regression
+PASS actual short fills and signed fees
+PASS persistent realized loss halt
+PASS approved manifest verified
+PASS expired manifest cannot trade
+PASS tampered report hash blocks trading
+PROMOTION_SELFTEST_OK 52 (no real API, cvc5 runtime checked only on actual promotion)

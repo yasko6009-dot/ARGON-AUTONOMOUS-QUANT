@@ -1,0 +1,182 @@
+[
+  {
+    "program": "(lambda (microprice $0))",
+    "scale": 1.6363775552091786,
+    "saturation": 0.09121986326016553,
+    "zero_rate": 0.0879812882331774
+  },
+  {
+    "program": "(lambda (imbalance $0))",
+    "scale": 65.39025490638394,
+    "saturation": 0.0,
+    "zero_rate": 0.05703490464195754
+  },
+  {
+    "program": "(lambda (ret1 $0))",
+    "scale": 1e-08,
+    "saturation": 0.31522130262684417,
+    "zero_rate": 0.6847786973731558
+  },
+  {
+    "program": "(lambda (ret3 $0))",
+    "scale": 0.12736110204163587,
+    "saturation": 0.43019071608492265,
+    "zero_rate": 0.4931630082763584
+  },
+  {
+    "program": "(lambda (ret6 $0))",
+    "scale": 1.206163524341695,
+    "saturation": 0.1275638718963656,
+    "zero_rate": 0.35354444044620364
+  },
+  {
+    "program": "(lambda (ret12 $0))",
+    "scale": 2.3937240271490503,
+    "saturation": 0.07358762144656351,
+    "zero_rate": 0.23155811442965096
+  },
+  {
+    "program": "(lambda (ret24 $0))",
+    "scale": 4.2011953023015645,
+    "saturation": 0.051457358762144655,
+    "zero_rate": 0.13727959697732997
+  },
+  {
+    "program": "(lambda (mneg (imbalance $0)))",
+    "scale": 65.39025490638394,
+    "saturation": 0.0,
+    "zero_rate": 0.05703490464195754
+  },
+  {
+    "program": "(lambda (mneg (microprice $0)))",
+    "scale": 1.6363775552091786,
+    "saturation": 0.09121986326016553,
+    "zero_rate": 0.0879812882331774
+  },
+  {
+    "program": "(lambda (mneg (ret1 $0)))",
+    "scale": 1e-08,
+    "saturation": 0.31522130262684417,
+    "zero_rate": 0.6847786973731558
+  },
+  {
+    "program": "(lambda (mneg (ret3 $0)))",
+    "scale": 0.12736110204163587,
+    "saturation": 0.43019071608492265,
+    "zero_rate": 0.4931630082763584
+  },
+  {
+    "program": "(lambda (mneg (ret6 $0)))",
+    "scale": 1.206163524341695,
+    "saturation": 0.1275638718963656,
+    "zero_rate": 0.35354444044620364
+  },
+  {
+    "program": "(lambda (mneg (ret12 $0)))",
+    "scale": 2.3937240271490503,
+    "saturation": 0.07358762144656351,
+    "zero_rate": 0.23155811442965096
+  },
+  {
+    "program": "(lambda (mneg (ret24 $0)))",
+    "scale": 4.2011953023015645,
+    "saturation": 0.051457358762144655,
+    "zero_rate": 0.13727959697732997
+  },
+  {
+    "program": "(lambda (mhalf (imbalance $0)))",
+    "scale": 32.69512745319197,
+    "saturation": 0.0,
+    "zero_rate": 0.05703490464195754
+  },
+  {
+    "program": "(lambda (mhalf (microprice $0)))",
+    "scale": 0.8181887776045893,
+    "saturation": 0.09121986326016553,
+    "zero_rate": 0.0879812882331774
+  },
+  {
+    "program": "(lambda (mhalf (ret1 $0)))",
+    "scale": 1e-08,
+    "saturation": 0.31522130262684417,
+    "zero_rate": 0.6847786973731558
+  },
+  {
+    "program": "(lambda (mhalf (ret3 $0)))",
+    "scale": 0.06368055102081793,
+    "saturation": 0.43019071608492265,
+    "zero_rate": 0.4931630082763584
+  },
+  {
+    "program": "(lambda (mhalf (ret6 $0)))",
+    "scale": 0.6030817621708475,
+    "saturation": 0.1275638718963656,
+    "zero_rate": 0.35354444044620364
+  },
+  {
+    "program": "(lambda (mhalf (ret12 $0)))",
+    "scale": 1.1968620135745252,
+    "saturation": 0.07358762144656351,
+    "zero_rate": 0.23155811442965096
+  },
+  {
+    "program": "(lambda (mhalf (ret24 $0)))",
+    "scale": 2.1005976511507822,
+    "saturation": 0.051457358762144655,
+    "zero_rate": 0.13727959697732997
+  },
+  {
+    "program": "(lambda (madd (imbalance $0) (imbalance $0)))",
+    "scale": 130.7805098127679,
+    "saturation": 0.0,
+    "zero_rate": 0.05703490464195754
+  },
+  {
+    "program": "(lambda (madd (imbalance $0) (microprice $0)))",
+    "scale": 68.80575210604485,
+    "saturation": 0.0,
+    "zero_rate": 0.056315221302626846
+  },
+  {
+    "program": "(lambda (madd (imbalance $0) (ret1 $0)))",
+    "scale": 65.39412762329562,
+    "saturation": 0.0,
+    "zero_rate": 0.05343648794530407
+  },
+  {
+    "program": "(lambda (madd (imbalance $0) (ret3 $0)))",
+    "scale": 65.44586851175313,
+    "saturation": 0.0,
+    "zero_rate": 0.04965815041381792
+  },
+  {
+    "program": "(lambda (madd (imbalance $0) (ret6 $0)))",
+    "scale": 65.62592673368283,
+    "saturation": 0.0,
+    "zero_rate": 0.046779417056495146
+  },
+  {
+    "program": "(lambda (msub (ret24 $0) (ret12 $0)))",
+    "scale": 2.711219512263695,
+    "saturation": 0.07178841309823678,
+    "zero_rate": 0.21374595178121628
+  },
+  {
+    "program": "(lambda (msub (microprice $0) (ret6 $0)))",
+    "scale": 2.9279867167719686,
+    "saturation": 0.050557754587981285,
+    "zero_rate": 0.047319179560993165
+  },
+  {
+    "program": "(lambda (mhalf (mneg (ret6 $0))))",
+    "scale": 0.6030817621708475,
+    "saturation": 0.1275638718963656,
+    "zero_rate": 0.35354444044620364
+  },
+  {
+    "program": "(lambda (mavg (microprice $0) (mneg (ret6 $0))))",
+    "scale": 1.4639933583859843,
+    "saturation": 0.050557754587981285,
+    "zero_rate": 0.047319179560993165
+  }
+]

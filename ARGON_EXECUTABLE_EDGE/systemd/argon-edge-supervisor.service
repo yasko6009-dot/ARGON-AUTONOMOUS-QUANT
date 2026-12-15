@@ -1,0 +1,19 @@
+[Unit]
+Description=ARGON EXECUTABLE EDGE local paper supervisor
+After=default.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/ARGON_EXECUTABLE_EDGE
+Environment=PYTHONUNBUFFERED=1
+Environment=ARGON_ENGINE_PYTHON=%h/ARGON_AUTONOMOUS_RD/.venv/bin/python
+ExecStart=/usr/bin/python3 %h/ARGON_EXECUTABLE_EDGE/supervisor.py
+Restart=on-failure
+RestartSec=10
+KillMode=process
+TimeoutStopSec=infinity
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target
